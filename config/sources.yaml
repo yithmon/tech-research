@@ -29,7 +29,7 @@ sources:
       status: dormant            # 长期停更，降为每月核查（2026-10-10 成本优化）
       check: monthly
       last_post: "2026-06-28"
-      last_checked: "2026-W45"    # 2026-11 月度核查（W45，仍停更）；W46 沿用，不重复抓
+      last_checked: "2026-W49"    # 2026-12 月度核查（W49，feed 一手，仍停更）
 
     # [已移除 2026-07-24] eugene-wei — Substack 停更自 2021，末篇长文 2023-07，仅 X 短推文活跃
 
@@ -45,7 +45,7 @@ sources:
       status: dormant            # 静默 13+ 周，降为每月核查（2026-10-10 成本优化）
       check: monthly
       last_post: "2026-07-10"
-      last_checked: "2026-W45"    # 2026-11 月度核查（W45，端点已 Next.js 动态化，仍停更）；W46 沿用
+      last_checked: "2026-W49"    # 2026-12 月度核查（W49，列表页可读，末篇仍 07-10，停更）
 
     - id: simon-willison
       name: "Simon Willison"
@@ -82,7 +82,7 @@ sources:
       status: dormant            # Substack 空壳、博客末篇 2/12，降为每月核查（2026-10-10 成本优化）
       check: monthly
       last_post: "2026-02-12"
-      last_checked: "2026-W45"    # 2026-11 月度核查（W45，仍停更）；W46 沿用
+      last_checked: "2026-W49"    # 2026-12 月度核查（W49，Substack archive 仍仅 Coming soon 占位，停更）
 
     # ─── AI Engineering Practice ───
     - id: addy-osmani
@@ -111,8 +111,8 @@ sources:
       focus: "LLM production architecture, evals, reusable patterns"
       status: dormant            # 末篇 6/21、已加入 Anthropic，降为每月核查（2026-10-10 成本优化）
       check: monthly
-      last_post: "2026-06-21"
-      last_checked: "2026-W45"    # 2026-11 月度核查（W45，仍停更）；W46 沿用
+      last_post: "2026-11-22"     # W49 月度核查发现回归：Lessons from 12 Evals: Where They Break and What to Measure Instead (2026-11-22, https://eugeneyan.com/writing/public-evals)，另有 06-30 talk 记录；连续两篇，建议 owner 评估转回活跃
+      last_checked: "2026-W49"    # 2026-12 月度核查（W49，RSS 一手，有回归新文；仍标 dormant 待 owner 确认）
 
     - id: jason-liu
       name: "Jason Liu"
@@ -126,7 +126,7 @@ sources:
       status: dormant            # 末篇 7/5、全年仅 8 篇，降为每月核查（2026-10-10 成本优化）
       check: monthly
       last_post: "2026-07-05"
-      last_checked: "2026-W45"    # 2026-11 月度核查（W45，仍停更）；W46 沿用
+      last_checked: "2026-W49"    # 2026-12 月度核查（W49，/writing 列表一手，末篇仍 07-05；index.xml 已 404，改用 /writing/）
 
     - id: hamel-husain
       name: "Hamel Husain"
@@ -180,8 +180,8 @@ sources:
       focus: "AI-era PM craft, prototyping, operational frameworks"
       status: dormant            # 末篇 8/23、48 天未更，降为每月核查（2026-10-10 成本优化）
       check: monthly
-      last_post: "2026-10-11"     # W45 月度核查发现单篇回归「The AI Transformation Playbook」(2026-10-11)
-      last_checked: "2026-W45"    # 2026-11 月度核查（W45，单篇回归，仍标 dormant 待观察）；W46 沿用
+      last_post: "2026-10-11"     # W45 月度核查发现单篇回归「The AI Transformation Playbook」(2026-10-11)；W49 复核仍无后续
+      last_checked: "2026-W49"    # 2026-12 月度核查（W49，feed 一手，单篇回归后无新文，仍标 dormant 待观察）
 
     # ─── AI + Cognitive Science ───
     - id: dan-williams
@@ -224,7 +224,7 @@ sources:
       status: dormant            # newsletter 全站 403、迁出 Beehiiv，降为每月核查（2026-10-10 成本优化）
       check: monthly
       last_post: "2026-09-07"
-      last_checked: "2026-W45"    # 2026-11 月度核查（W45，marclou.com DNS 失败未成功，沿用旧值）；W46 沿用
+      last_checked: "2026-W49"    # 2026-12 月度核查（W49，marclou.com 主站+/newsletter 均 transport error 未成功，沿用旧值，下月再核）
       # 端点更新（2026-10-31 实测）：newsletter.marclou.com 仍 403，但主站 marclou.com 可达——
       #    含最近三期 newsletter 标题+链接，文章托管在 marclou.com/p/<slug>，完整归档在 marclou.com/newsletter。
       #    monthly 核查时改用主站，别死磕 403 的 newsletter 子域。
